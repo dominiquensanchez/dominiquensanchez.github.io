@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>MeddieDose · Dominique Sanchez</title>
-    <meta name="description" content="Case study: designing and building MeddieDose, a phone app for managing medications and bringing concerns to your care team." />
+    <meta name="description" content="Case study: MeddieDose helps people voice medication concerns so they don’t quietly stop taking what they need. Research, design and a real phone app in progress." />
     <meta name="color-scheme" content="light dark" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,35 +28,150 @@
     <main id="main">
       <section class="hero">
         <div class="wrap stack">
-          <p class="eyebrow">Case study · In progress</p>
+          <p class="eyebrow">Case study · Digital health &amp; HCI</p>
           <h1>MeddieDose</h1>
           <p class="lead">
-            A phone app that helps people who take several medications keep track of them their own way, and bring
-            their questions to the people who can help.
+            Helping people voice medication concerns, so they don’t quietly stop taking what they need.
           </p>
           <div class="actions">
             <a class="btn btn-primary" href="prototype/">Try the clickable prototype</a>
             <a class="btn btn-outline" href="https://github.com/dominiquensanchez/MeddieDose">See the code on GitHub</a>
           </div>
           <dl class="facts">
+            <div><dt>My role</dt><dd>Original idea, project manager and lead designer; now building the real app</dd></div>
             <div><dt>Team</dt><dd>Dominique Sanchez and <span class="fill">[Abbigail Crouse, linked to her portfolio or LinkedIn]</span></dd></div>
-            <div><dt>My role</dt><dd><span class="fill">[What you did, e.g. research, product design, development]</span></dd></div>
-            <div><dt>Platform</dt><dd>iPhone and Android (Expo / React Native)</dd></div>
-            <div><dt>Backend</dt><dd>Supabase: accounts, PostgreSQL, Row Level Security</dd></div>
-            <div><dt>Status</dt><dd>Prototype done; real app being built page by page</dd></div>
+            <div><dt>Context</dt><dd><span class="fill">[Course name, school]</span>, Fall 2026</dd></div>
+            <div><dt>Methods</dt><dd>Literature review, personas, Crazy 8s, prototyping, walkthrough feedback</dd></div>
           </dl>
         </div>
       </section>
 
       <section>
         <div class="wrap prose">
-          <h2>The problem</h2>
+          <h2>Where it started</h2>
           <p>
-            Medication apps are mostly reminders. The harder moments happen between doses: you feel dizzy and aren’t
-            sure the new medication is working, you almost take an extra dose, your refill is “too early” again, or
-            your pill suddenly looks different. By the time you see your doctor, half of it is forgotten.
+            I’ve worked in pharmacies for 10 years. Pharmacies and doctors can see when a patient isn’t taking their
+            medication, and the standard response is a call reminding them to comply. That call rarely touches
+            <em>why</em>: the patient doesn’t understand the medication, doesn’t feel in control of their own care,
+            or believes they know their body better than their doctor does.
           </p>
-          <p><span class="fill">[What you’ve seen first-hand, e.g. at the pharmacy, that made you want to build this.]</span></p>
+          <p>
+            I pitched the idea to my class as <strong>SocialMed</strong>: a medication app built on
+            Self-Determination Theory. Classmates joined teams based on interest, and Abbigail Crouse joined mine.
+            The project became MeddieDose.
+          </p>
+          <figure class="figure">
+            <img src="images/original-pitch.webp" width="960" height="540" loading="lazy" alt="My original pitch slide, Social Med Platform: the problem, the idea based on Self-Determination Theory, and the research focus." />
+            <figcaption>My original pitch slide, before the team formed.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="prose">
+            <h2>The problem: adherence breaks down quietly</h2>
+            <p>
+              Most adherence apps treat missed doses as forgetting, so they send reminders. Our literature review of
+              14 sources on medication adherence, intentional non-adherence and online health communities pointed to a
+              bigger gap: what people feel about their medication between appointments.
+            </p>
+          </div>
+          <div class="status three">
+            <div>
+              <h3>Forgetting</h3>
+              <p>Busy routines and complex schedules. Reminders already handle this well.</p>
+            </div>
+            <div>
+              <h3>Unvoiced concerns</h3>
+              <p>Side effects, cost, stigma or doubt that people never raise with their care team, so they stop on their own.</p>
+            </div>
+            <div>
+              <h3>Feeling alone</h3>
+              <p>People rarely know whether others share the same worries. Social support is largely missing from adherence tools.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="prose">
+            <h2>The theory behind it</h2>
+            <p>
+              Self-Determination Theory (Ryan &amp; Deci, 2000) says lasting motivation depends on three needs:
+              autonomy, competence and relatedness. A meta-analysis by Ng et al. (2012) found that support for these
+              needs is linked to better health outcomes, with competence the strongest predictor. Each need became a
+              feature.
+            </p>
+          </div>
+          <div class="status three">
+            <div>
+              <h3>Autonomy</h3>
+              <p>People set their own dose times and log on their own terms, without nagging.</p>
+            </div>
+            <div>
+              <h3>Competence</h3>
+              <p>Plain-language explanations of how each medication works and its side effects.</p>
+            </div>
+            <div>
+              <h3>Relatedness</h3>
+              <p>A Concern List to bring to the care team, and anonymous counts showing others share the concern.</p>
+            </div>
+          </div>
+          <div class="prose" style="margin-top: 28px">
+            <p class="callout">
+              <strong>Research question:</strong> How might a social, privacy-first space for capturing medication
+              concerns help people stay on their medication and talk to their care team?
+            </p>
+            <p>
+              <strong>Hypothesis:</strong> if people can log concerns as they arise and see that peers share them, they
+              will be more likely to raise those concerns with a clinician instead of stopping on their own.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>Meet Amber</h2>
+          <p>
+            I built our primary persona, Amber Smith, from real patient stories I’ve seen over 10 years in pharmacy.
+            Amber takes extra medication based on how she feels, is told her refills are “too early,” and feels unheard
+            by her care team. Abbigail designed her persona card.
+          </p>
+          <figure class="figure">
+            <img src="images/persona-amber.webp" width="1072" height="708" loading="lazy" alt="Persona card for Amber Smith, patient and caregiver, age 35, with her context, goals, frustrations and self-determination needs." />
+            <figcaption>Persona: Dominique Sanchez. Card design: Abbigail Crouse.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="prose">
+            <h2>From sketches to a testable prototype</h2>
+            <ol class="steps">
+              <li><span><strong>Literature review:</strong> 14 sources, used to define the problem.</span></li>
+              <li><span><strong>Crazy 8s:</strong> each of us sketched eight concepts, then we converged on the one that best addressed unvoiced concerns: the Concern List.</span></li>
+              <li><span><strong>Individual prototypes:</strong> each of us prototyped a different feature, with a walkthrough video, and gathered feedback.</span></li>
+              <li><span><strong>Final design:</strong> Abbigail and I made the design decisions together and combined the strongest ideas into one prototype.</span></li>
+            </ol>
+          </div>
+          <div class="process">
+            <figure class="figure">
+              <img src="images/crazy-8s-abbigail.webp" width="1600" height="1238" loading="lazy" alt="Hand-drawn Crazy 8s sketches: a Concern List flow and a post-appointment questions flow." />
+              <figcaption>Crazy 8s sketches by Abbigail Crouse: the Concern List and post-appointment questions.</figcaption>
+            </figure>
+            <figure class="figure">
+              <img src="images/routine-flow-dominique.webp" width="920" height="372" loading="lazy" alt="Five screens of a medication routine flow: home, manage routine, Meddie’s suggestion, edit routine, routine saved." />
+              <figcaption>My medium-fidelity routine flow: Meddie suggests dose times, and nothing is saved until the patient approves.</figcaption>
+            </figure>
+            <figure class="figure figure-narrow">
+              <img src="images/ai-summaries-abbigail.webp" width="430" height="1321" loading="lazy" alt="Medication Summaries screen with an Ask Meddie box, a condition guide and medication guides." />
+              <figcaption>Abbigail’s AI medication summaries prototype.</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -65,18 +180,10 @@
           <div class="prose">
             <h2>The design</h2>
             <p>
-              We designed the prototype around a fictional patient, Amber, and three flows: her day-to-day doses and
-              concerns, her medications and refills, and planning visits. One story ran through it: Amber feels
-              dizzy, isn’t sure her new medication is working, almost doubles a dose, and brings all of it to her
-              appointment instead.
+              The final prototype follows Amber through one concern, start to finish: she notices her new pill makes
+              her dizzy in the morning, logs it in seconds, sees that others on the same medication raised it too, and
+              brings it to her appointment instead of quietly stopping.
             </p>
-            <ol class="steps">
-              <li><span><strong>Check in and log a concern</strong> in seconds, in her own words, tagged so patterns show.</span></li>
-              <li><span><strong>Ask MeddieAI</strong> for plain-language answers from verified sources. It never suggests a dose change.</span></li>
-              <li><span><strong>Bring My List to the visit</strong> and go through it in Appointment mode, with the provider’s notes.</span></li>
-            </ol>
-            <p><span class="fill">[Who did what on the design, e.g. “Abbigail led the persona and research; I led the screens and flows.”]</span></p>
-            <p><span class="fill">[Amber’s persona card goes here: send me the image and I’ll add it.]</span></p>
           </div>
           <ul class="gallery">
             <li>
@@ -120,20 +227,55 @@
       </section>
 
       <section>
+        <div class="wrap">
+          <div class="prose">
+            <h2>What we learned, and what we can’t claim yet</h2>
+            <p>
+              Patients want to know what’s going on with their health, but not an overload of medical jargon. Plain
+              explanations, with the option to go deeper and save a question for later, let each person decide how
+              much they want at every step.
+            </p>
+          </div>
+          <div class="status">
+            <div>
+              <h3>Limitations</h3>
+              <ul>
+                <li>A medium-fidelity prototype, not a working app</li>
+                <li>Small, informal feedback group, mostly students</li>
+                <li>No measurement of real adherence over time</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Risks</h3>
+              <ul>
+                <li>Privacy: health data is highly sensitive</li>
+                <li>Misinformation: peer comments could discourage needed medication</li>
+                <li>Over-reliance: the app must never replace clinical advice</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
         <div class="wrap prose">
-          <h2>Building the real app</h2>
+          <h2>Now: building the real app</h2>
           <p>
-            The prototype is a clickable web page with sample data. I’m now building MeddieDose as a real phone app
-            for anyone to use, one page at a time.
+            I’m now turning the prototype into a real phone app for anyone to use, one page at a time. It’s the next
+            step in our plan: from a prototype to a working app with secure storage.
           </p>
           <ul>
             <li><strong>Phone app:</strong> Expo and React Native, so one codebase runs on iPhone and Android.</li>
             <li><strong>Accounts and data:</strong> Supabase, with a PostgreSQL database.</li>
             <li>
               <strong>Privacy first:</strong> every table uses Row Level Security, so each person can read and change
-              only their own medications. I tested the rules with two test accounts before connecting any screens.
+              only their own medications. The rules were tested with two test accounts before any screens were connected.
             </li>
             <li><strong>Secrets stay on the server:</strong> AI provider keys never ship inside the app.</li>
+            <li>
+              <strong>How I build it:</strong> I design and direct the work, with
+              <a href="https://claude.com/claude-code">Claude Code</a> as a coding partner.
+            </li>
           </ul>
           <div class="status">
             <div>
@@ -150,22 +292,29 @@
                 <li>Today: log doses as taken, later or skipped</li>
                 <li>Concerns, My List and Appointment mode</li>
                 <li>MeddieAI, comparing AI models for answer quality</li>
+                <li>Usability testing with people managing long-term medication</li>
               </ul>
             </div>
           </div>
+          <p><span class="fill">[Optional: two or three things you’ve learned building it, in your own words.]</span></p>
         </div>
       </section>
 
       <section>
         <div class="wrap prose">
-          <h2>How I built it</h2>
-          <p>
-            MeddieDose began as a team project with Abbigail Crouse. I’m building the real app, directing its
-            development with <a href="https://claude.com/claude-code">Claude Code</a> as a coding partner.
-            <span class="fill">[Optional: a sentence on what you decided yourself, e.g. the privacy model, the flows, what to build next.]</span>
-          </p>
-          <h3>What I’ve learned so far</h3>
-          <p><span class="fill">[Two or three things you learned, e.g. how a backend works, why Row Level Security matters for health data.]</span></p>
+          <h2>Sources</h2>
+          <ul class="sources">
+            <li>
+              Richard M. Ryan and Edward L. Deci. 2000. Self-determination theory and the facilitation of intrinsic
+              motivation, social development, and well-being. <em>American Psychologist</em> 55, 1, 68–78.
+            </li>
+            <li>
+              Johan Y. Y. Ng, Nikos Ntoumanis, Cecilie Thøgersen-Ntoumani, Edward L. Deci, Richard M. Ryan, Joan L. Duda,
+              and Geoffrey C. Williams. 2012. Self-Determination Theory Applied to Health Contexts: A Meta-Analysis.
+              <em>Perspectives on Psychological Science</em> 7, 4, 325–340.
+              <a href="https://doi.org/10.1177/1745691612447309">doi:10.1177/1745691612447309</a>
+            </li>
+          </ul>
         </div>
       </section>
     </main>
