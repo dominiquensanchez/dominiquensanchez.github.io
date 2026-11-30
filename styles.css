@@ -423,6 +423,11 @@ section + section {
   color: var(--ink);
   display: block;
 }
+.figure figcaption a {
+  display: inline-block;
+  margin-top: 6px;
+  font-weight: 600;
+}
 .hint {
   margin-top: 16px;
   font-size: 14px;
