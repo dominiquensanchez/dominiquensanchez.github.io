@@ -50,6 +50,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto; /* keep the aspect ratio when an image is scaled down */
   display: block;
 }
 

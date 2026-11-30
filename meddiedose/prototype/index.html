@@ -13,8 +13,24 @@
     />
     <script type="module" crossorigin src="./assets/index-C5ouC21J.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BmmDfq2a.css">
+  
+    <!-- Portfolio banner: a way back out of the prototype. Not part of the prototype itself. -->
+    <style>
+      .portfolio-bar {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 1000; height: 44px;
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 0 16px; background: #1a2533; color: #dce5ef;
+        font: 500 14px/1.2 Inter, system-ui, sans-serif;
+      }
+      .portfolio-bar a { flex: none; white-space: nowrap; color: #ffffff; font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+      .portfolio-bar a:hover { text-decoration: underline; }
+      .portfolio-bar span { opacity: 0.85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      body { padding-top: 44px; }
+      .screen { height: calc(100dvh - 44px) !important; }
+    </style>
   </head>
   <body>
+    <nav class="portfolio-bar" aria-label="Portfolio"><a href="../">← Back to the case study</a><span>MeddieDose prototype · sample data</span></nav>
     <div id="root"></div>
   </body>
 </html>
