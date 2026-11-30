@@ -281,8 +281,8 @@ section + section {
 }
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  gap: 24px 16px;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 36px 28px;
   margin: 32px 0 0;
   padding: 0;
   list-style: none;
@@ -296,6 +296,18 @@ section + section {
 .gallery img {
   border-radius: 22px;
   border: 1px solid var(--border);
+}
+.zoom {
+  display: block;
+  border-radius: 22px;
+  cursor: zoom-in;
+}
+.zoom:hover img {
+  border-color: var(--accent);
+}
+.gallery .zoom img {
+  width: 100%;
+  max-width: 360px;
 }
 .gallery figcaption {
   font-size: 14px;
