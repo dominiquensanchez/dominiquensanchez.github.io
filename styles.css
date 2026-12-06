@@ -627,6 +627,10 @@ section + section {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
+.slide-cta {
+  justify-content: center;
+  margin-top: 20px;
+}
 .dots {
   display: flex;
   justify-content: center;
