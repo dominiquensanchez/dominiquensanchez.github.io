@@ -390,12 +390,26 @@ section + section {
   border: 1px solid var(--border);
   background: #fff;
 }
+/* Smaller figure: the image and its caption sit together in the middle of the column,
+   with the caption left-aligned to the image's edge. */
 .figure-narrow {
-  align-items: center;
-  text-align: center;
+  width: min(640px, 100%);
+  margin-inline: auto;
 }
 .figure-narrow img {
-  max-width: min(640px, 100%);
+  width: 100%;
+}
+
+/* Research: the poster's green instead of the site's blue, on the home card and the case study. */
+.theme-research {
+  --accent: #015036;
+  --accent-soft: #e1ede6;
+}
+@media (prefers-color-scheme: dark) {
+  .theme-research {
+    --accent: #7fc4a1;
+    --accent-soft: #1d3a2e;
+  }
 }
 .note {
   font-size: 14px;
