@@ -390,6 +390,21 @@ section + section {
   border: 1px solid var(--border);
   background: #fff;
 }
+.figure-narrow img {
+  max-width: min(640px, 100%);
+}
+.tools {
+  font-size: 15px;
+  color: var(--muted);
+}
+.prose h3 {
+  margin-top: 8px;
+}
+.project img.project-square {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 14px;
+}
 .figure figcaption {
   font-size: 14px;
   color: var(--muted);

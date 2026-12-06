@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Picturing the Metaphor · Dominique Sanchez</title>
+    <meta name="description" content="Research case study: testing how to prompt AI models for companion images that actually match their metaphor." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="../styles.css?v=7" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="site-name" href="../">Dominique Sanchez</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="../#projects">Projects</a>
+          <a href="../#about">About</a>
+          <a href="../#contact">Contact</a>
+          <a href="../Dominique_Sanchez_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap stack">
+          <p class="eyebrow">Case study · Undergraduate HCI research</p>
+          <h1>Picturing the Metaphor</h1>
+          <p class="lead">
+            How a vague picture in a demo turned into my own research: finding out how to prompt AI models for images
+            that actually match their metaphor.
+          </p>
+          <dl class="facts">
+            <div><dt>My role</dt><dd>OUR Research Scholar, undergraduate researcher</dd></div>
+            <div><dt>Mentor</dt><dd>Dr. Matin Yarmand, Human-Centered Computing and Education</dd></div>
+            <div><dt>When</dt><dd>Aug 2026 to present; presented at SNCURCS, Nov 2026</dd></div>
+            <div><dt>Methods</dt><dd>Prompt engineering, a pilot study, an evaluation rubric, peer ratings, research workbooks</dd></div>
+          </dl>
+          <p class="tools"><strong>Tools:</strong> Google Sheets, Gemini, Claude, Artificial Analysis Image Lab (since discontinued), Arena AI, GPT Image 2</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <figure class="figure">
+            <a class="zoom" href="images/poster-models.webp" target="_blank" rel="noopener" aria-label="Open the model comparison full size"><img src="images/poster-models.webp" width="1800" height="1089" alt="Two metaphors, mathematics and design research, each pictured by the old model and the new model with the same prompt. The old images show a portrait and a hallway; the new ones show a proof on paper surrounded by coordinate frames, and a researcher drawing a map of tiny people." /></a>
+            <figcaption>From my poster: the same metaphor and prompt, before and after. The old model shows a person or place; the new one pictures the ideas. Old-model images and metaphors from a lab member’s tool demo.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>Where it started</h2>
+          <p>
+            Going into this research, I had no idea what to expect. I came in thinking I would take over a different
+            project I was shown at the end of last semester. Instead, Dr. Yarmand gave me options and showed me the
+            lab’s work on metaphors, including a demo a lab member made for his poster.
+          </p>
+          <p>
+            The tool helps people read academic papers from other fields. It gives you a text metaphor, and also a
+            picture metaphor. It was a really cool concept, but the pictures lacked context. They had nothing to do with
+            the text metaphor. They were generic, they were mainly women, and most of them were white women. There was
+            some diversity, but it was very limited. They didn’t tell a story, and I had no clue what was happening in
+            them. I brought that to Dr. Yarmand and wondered if there was a way to make the images better.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>Learning how the images are made</h2>
+          <p>
+            I had no idea what prompt engineering was, and I had never worked with an API key. I thought the image was
+            all made natively, in one step. Learning that the text model usually rewrites the prompt, sends it to the
+            image model, and sends the generated image back was one of the coolest things I learned.
+          </p>
+          <p>
+            I was testing Gemini at first, and when I wasn’t sure how it was generating the images, I asked it. That
+            answer helped me figure out my next steps. I was also worried my chat history might be shaping the images,
+            so I wanted a cleaner way to compare models. That turned into a new question: what should I be comparing?
+            That’s where my conditions started to come about.
+          </p>
+          <ul>
+            <li><strong>The raw metaphor</strong>, sent straight to the image model (the control)</li>
+            <li><strong>An LLM rewrite</strong> of the metaphor into an image prompt</li>
+            <li><strong>The LLM filling in my template</strong></li>
+            <li>
+              <strong>My template, sent straight to the image model with no rewrite at all.</strong> This is the one I
+              most wanted to test, because my thought process was: do I need to rewrite at all? It was my idea, from
+              asking whether I could put my template in the raw image model to see if there was any difference. In the
+              pilot, it was the condition raters preferred most often.
+            </li>
+          </ul>
+          <figure class="figure">
+            <a class="zoom" href="images/poster-strategies.webp" target="_blank" rel="noopener" aria-label="Open the four prompt strategies full size"><img src="images/poster-strategies.webp" width="1800" height="1115" loading="lazy" alt="The four prompt strategies, each with its steps (metaphor, VPR template, LLM rewrite, image model) and the library and computer science images it produced." /></a>
+            <figcaption>From my poster: each condition’s steps, and the images it made for the library and computer science metaphors.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>My workbook became my framework</h2>
+          <p>
+            This was a very open research project, with no direction at the start, so I needed a way to track what I
+            did. From the beginning I knew I wanted my work to be detailed and organized, so I created research
+            workbooks. They helped me set up my conditions and my models and keep it all on track. I set up a workbook
+            for each step (model generation, style, the VPR template, the MPT template), similar to each other but
+            designed for that step.
+          </p>
+          <p>
+            I actually remember that day. I really wanted to work on the research, but I also wanted to create the
+            workbook, and I was afraid I was devoting too much time to it. But it allowed my work to become so much
+            better after. It had a tab for my conditions, a master list of every metaphor with its source paragraph, a
+            tracking matrix that pulled in each prompt with formulas (the first sheet formulas I’d ever written), and a
+            scoring rubric mapped to the metaphor literature.
+          </p>
+          <p>My workbook is one of the things I’m proudest of, because it’s what kept the quality of my work high.</p>
+          <figure class="figure">
+            <a class="zoom" href="images/workbook-tracking.webp" target="_blank" rel="noopener" aria-label="Open the workbook screenshot full size"><img src="images/workbook-tracking.webp" width="1800" height="502" loading="lazy" alt="My prompt tracking matrix: each run’s metaphor, condition, VPR mechanics, style and final prompt, beside the images three models made from it." /></a>
+            <figcaption>My prompt tracking matrix: one row per run, with the same metaphor pictured by three image models side by side.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>The VPR template</h2>
+          <p>
+            The second thing I’m proudest of is the visual prompt template (VPR) I created, built on the elements of
+            good storytelling: theme, characters and setting, plus conflict, which I added. Because of how it’s set up,
+            I can change one thing at a time and test it. I used it in a similar style to build a metaphor prompt
+            template (MPT), grounded in the metaphor design literature from Dr. Yarmand’s work and the researchers
+            before him.
+          </p>
+          <figure class="figure figure-narrow">
+            <a class="zoom" href="images/poster-vpr.webp" target="_blank" rel="noopener" aria-label="Open the VPR diagram full size"><img src="images/poster-vpr.webp" width="1560" height="765" loading="lazy" alt="Diagram of the VPR: a text metaphor goes into four parts, theme, setting, characters and conflict, which produce one paragraph for the image model." /></a>
+            <figcaption>The VPR as it was in the pilot. I later dropped the target style input.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>Testing and what changed</h2>
+          <ul>
+            <li>Two rounds of peer ratings with lab members, using a rubric grounded in metaphor-design literature.</li>
+            <li>
+              No more than 10 metaphors in a sitting. I read between 30 and 60 in a sitting, and it was very hard; I
+              felt fatigued.
+            </li>
+            <li>
+              When the image model changed, the new one leaned toward a style I really did not like. It was frustrating
+              and a little overwhelming, but because of the template I could change things independently to make it
+              work with the new model.
+            </li>
+            <li>
+              I dropped the style input. I wanted to see whether the AI could choose the best style for the metaphor on
+              its own, without being prompted. People’s style preferences are also different from each other, so style
+              should come down to what helps someone understand the metaphor best.
+            </li>
+            <li>
+              No text in the images: when I was creating them, I saw them large, but I knew the tool would show them as
+              small thumbnails, where text would clutter them. When the new model started replacing “no text” with
+              excessive symbols, I updated the VPR so any writing is indistinguishable and kept minimal.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>What I found</h2>
+          <p>
+            These come from a small pilot, with 3 HCI students and two rounds of ratings, so they’re early patterns,
+            not proven results.
+          </p>
+          <ul>
+            <li>
+              <strong>The rewrite step may not be necessary.</strong> 24 of 33 choices went to images made without an
+              LLM rewrite, and the template alone was preferred most often (14 of 33).
+            </li>
+            <li>
+              <strong>The rewrite told a story but dropped the technical meaning.</strong> For the computer science
+              metaphor, LLM-rewrite images scored 2.0 to 2.3 of 5 on mapping fidelity, compared with 3.5 for the
+              template alone.
+            </li>
+            <li>
+              <strong>Image style seems to depend on the field</strong>, gathered qualitatively from the raters’ group
+              discussion after the study. The library metaphor worked as an atmospheric scene, while raters preferred
+              more informational images for computer science.
+            </li>
+          </ul>
+          <figure class="figure">
+            <a class="zoom" href="images/poster-results.webp" target="_blank" rel="noopener" aria-label="Open the results chart full size"><img src="images/poster-results.webp" width="1800" height="471" loading="lazy" alt="Bar charts of times each strategy was preferred. Library, 18 comparisons: raw metaphor 5, LLM rewrite 4, template plus LLM 1, template alone 8. Computer science, 15 comparisons: raw metaphor 5, LLM rewrite 1, template plus LLM 3, template alone 6." /></a>
+            <figcaption>Times each strategy was preferred, from my poster.</figcaption>
+          </figure>
+          <p>Because the pilot was so small, my next step is a full-scale study.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>The poster</h2>
+          <p>I presented this work as a poster at SNCURCS in November 2026.</p>
+          <figure class="figure">
+            <a class="zoom" href="images/poster-full.webp" target="_blank" rel="noopener" aria-label="Open the full poster"><img src="images/poster-full.webp" width="2000" height="1600" loading="lazy" alt="My SNCURCS poster, Picturing the Metaphor: introduction, research question, method, the VPR template, four prompt strategies, results charts, the old vs new model comparison, results, next steps and references." /></a>
+            <figcaption>Picturing the Metaphor, SNCURCS 2026. Click to open full size.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>What I’m still learning</h2>
+          <p>
+            The hardest part for me is working toward a goal without ever getting to the end. I like to have things
+            planned out, and I like knowing when something will be finished. This research is so open-ended that I
+            don’t think the coding or the updates will ever be fully finished. It’s still open: the study I get to
+            decide on next semester is still all my decisions.
+          </p>
+          <p>
+            Going into it, I was nervous, scared and worried. Similar to my pharmacy experience, when I took over the
+            Easy Packs program and created a system that worked, I was able to create a system that worked here too.
+            This research has taught me that I’m capable of working open-ended and self-directing. Now I feel confident
+            in my ability to handle it, especially with a mentor like mine who supports me.
+          </p>
+          <h3>What’s next</h3>
+          <p>A comprehension study comparing the text metaphor alone with the text plus its image.</p>
+          <h3>Sources</h3>
+          <ul class="sources">
+            <li>Yarmand, M., Reed, C. N., Tandon, U., Hekler, E. B., Weibel, N., &amp; Wang, A. Y. (2025). Towards Dialogic and On-Demand Metaphors for Interdisciplinary Reading. CHI ’25. <a href="https://doi.org/10.1145/3706598.3713698">doi.org/10.1145/3706598.3713698</a></li>
+            <li>Reed, C. N., Strohmeier, P., &amp; McPherson, A. P. (2023). Negotiating Experience and Communicating Information Through Abstract Metaphor. CHI ’23. <a href="https://doi.org/10.1145/3544548.3580700">doi.org/10.1145/3544548.3580700</a></li>
+            <li>Suchman, L. (2002). Located accountabilities in technology production. Scandinavian Journal of Information Systems, 14(2), Article 7.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">© 2026 Dominique Sanchez · <a href="../">Back to portfolio</a></div>
+    </footer>
+  </body>
+</html>
