@@ -27,6 +27,8 @@
       .portfolio-bar span { opacity: 0.85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       body { padding-top: 44px; }
       .screen { height: calc(100dvh - 44px) !important; }
+      /* Fix from the original build: the scrolling filter chips on My List were squeezed to 4px tall. */
+      .chip-group--scroll { flex-shrink: 0; }
 
       /* Phone frame on larger screens, matching the slideshow on the case study.
          On a real phone the prototype stays full screen. */
