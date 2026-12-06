@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="../styles.css?v=5" />
+    <link rel="stylesheet" href="../styles.css?v=6" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -201,7 +201,7 @@
         </div>
       </section>
 
-      <section>
+      <section id="design">
         <div class="wrap">
           <div class="prose">
             <h2>The design</h2>
@@ -211,44 +211,69 @@
               brings it to her appointment instead of quietly stopping.
             </p>
           </div>
-          <ul class="gallery">
-            <li>
-              <figure>
-                <a class="zoom" href="images/today.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="images/today.webp" width="390" height="844" loading="lazy" alt="Today screen with the week’s logged doses and today’s doses by time." /></a>
-                <figcaption><strong>Today</strong>Doses grouped by the times the person chose, with taken, later or skip.</figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <a class="zoom" href="images/checkin.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="images/checkin.webp" width="390" height="844" loading="lazy" alt="Daily check-in with mood and symptom choices." /></a>
-                <figcaption><strong>Daily check-in</strong>Tap what fits, skip anything. What’s working matters too.</figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <a class="zoom" href="images/meddie.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="images/meddie.webp" width="390" height="844" loading="lazy" alt="MeddieAI answering a question about dizziness on sertraline, with sources." /></a>
-                <figcaption><strong>MeddieAI</strong>Answers with sources and a clear line: dose changes go to the care team.</figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <a class="zoom" href="images/my-list.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="images/my-list.webp" width="390" height="844" loading="lazy" alt="My List of concerns for the next visit." /></a>
-                <figcaption><strong>My List</strong>Concerns saved for the next visit, tagged by type.</figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <a class="zoom" href="images/appointment.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="images/appointment.webp" width="390" height="844" loading="lazy" alt="Appointment mode checking off concerns with provider notes." /></a>
-                <figcaption><strong>Appointment mode</strong>Go through the list together and check items off.</figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <a class="zoom" href="images/my-meds.webp" target="_blank" rel="noopener" aria-label="Open full-size image"><img src="images/my-meds.webp" width="390" height="844" loading="lazy" alt="MyMeds list with pronunciations, pill images and refill dates." /></a>
-                <figcaption><strong>MyMeds</strong>Each medication with how to say it, when to take it, and refills.</figcaption>
-              </figure>
-            </li>
-          </ul>
+          <div class="slides" id="slides" tabindex="0" aria-label="Screens from the final prototype. Use the arrow keys to move between them.">
+            <article class="slide" aria-label="1 of 6: Today">
+              <div>
+                <p class="step">Screen 1 of 6</p>
+                <h3>Today</h3>
+                <p class="what">Doses grouped by the times the person chose, with taken, later or skip.</p>
+              </div>
+              <div class="phone"><img src="images/today.webp" width="390" height="844" loading="eager" alt="Today screen with the week’s logged doses and today’s doses by time." /></div>
+            </article>
+            <article class="slide" aria-label="2 of 6: Daily check-in">
+              <div>
+                <p class="step">Screen 2 of 6</p>
+                <h3>Daily check-in</h3>
+                <p class="what">Tap what fits, skip anything. What’s working matters too.</p>
+              </div>
+              <div class="phone"><img src="images/checkin.webp" width="390" height="844" loading="lazy" alt="Daily check-in with mood and symptom choices." /></div>
+            </article>
+            <article class="slide" aria-label="3 of 6: MeddieAI">
+              <div>
+                <p class="step">Screen 3 of 6</p>
+                <h3>MeddieAI</h3>
+                <p class="what">Answers with sources and a clear line: dose changes go to the care team.</p>
+              </div>
+              <div class="phone"><img src="images/meddie.webp" width="390" height="844" loading="lazy" alt="MeddieAI answering a question about dizziness on sertraline, with sources." /></div>
+            </article>
+            <article class="slide" aria-label="4 of 6: My List">
+              <div>
+                <p class="step">Screen 4 of 6</p>
+                <h3>My List</h3>
+                <p class="what">Concerns saved for the next visit, tagged by type.</p>
+              </div>
+              <div class="phone"><img src="images/my-list.webp" width="390" height="844" loading="lazy" alt="My List of concerns for the next visit." /></div>
+            </article>
+            <article class="slide" aria-label="5 of 6: Appointment mode">
+              <div>
+                <p class="step">Screen 5 of 6</p>
+                <h3>Appointment mode</h3>
+                <p class="what">Go through the list together and check items off.</p>
+              </div>
+              <div class="phone"><img src="images/appointment.webp" width="390" height="844" loading="lazy" alt="Appointment mode checking off concerns with provider notes." /></div>
+            </article>
+            <article class="slide" aria-label="6 of 6: MyMeds">
+              <div>
+                <p class="step">Screen 6 of 6</p>
+                <h3>MyMeds</h3>
+                <p class="what">Each medication with how to say it, when to take it, and refills.</p>
+              </div>
+              <div class="phone"><img src="images/my-meds.webp" width="390" height="844" loading="lazy" alt="MyMeds list with pronunciations, pill images and refill dates." /></div>
+            </article>
+          </div>
+          <div class="slide-controls">
+            <button type="button" id="slide-prev" aria-label="Previous screen">‹</button>
+            <span class="slide-count" id="slide-count" aria-live="polite">1 of 6</span>
+            <button type="button" id="slide-next" aria-label="Next screen">›</button>
+          </div>
+          <div class="dots" id="slide-dots">
+            <button type="button" aria-label="Show Today"></button>
+            <button type="button" aria-label="Show Daily check-in"></button>
+            <button type="button" aria-label="Show MeddieAI"></button>
+            <button type="button" aria-label="Show My List"></button>
+            <button type="button" aria-label="Show Appointment mode"></button>
+            <button type="button" aria-label="Show MyMeds"></button>
+          </div>
         </div>
       </section>
 
@@ -280,6 +305,43 @@
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap prose">
+          <h2>What changed as I built it</h2>
+          <p>
+            I chose to build the real app one page at a time, on purpose. Testing each page as I go shows me the real
+            edits: the places where the prototype looked right but didn’t fit how people actually take their
+            medications. Here are some of the changes so far.
+          </p>
+          <ul>
+            <li>
+              <strong>Real directions aren’t always simple.</strong> Some medications are 1 tablet on some days and 2 on
+              others, so a medication can now have more than one set of directions.
+            </li>
+            <li>
+              <strong>Not everyone’s day starts at 7.</strong> The first version assumed 7:00 was breakfast. Now setting up
+              an account starts with the person’s own routine, when they wake up and when they go to bed, so their dose
+              times fit their day, not ours.
+            </li>
+            <li>
+              <strong>As-needed medications count too.</strong> PRN meds have an “I took it” button that keeps track of
+              how many in a day and how many in so many hours, so patients can still log them.
+            </li>
+            <li>
+              <strong>Every change is saved.</strong> Each change to a medication is kept in a history log, because knowing
+              what changed keeps patients informed about their own care. More informed means more competence, one of the
+              three needs MeddieDose is built on. The entries are collapsible so the history doesn’t overwhelm anyone.
+            </li>
+            <li>
+              <strong>My Concerns became My List.</strong> A patient’s concerns are important, but so are their wins. When
+              it comes to health, knowing what’s working is just as important as knowing what isn’t. Abbigail and I
+              renamed the list so it holds both, so no one feels they need a problem to have something to bring to their
+              care team.
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -354,5 +416,49 @@
     <footer class="site-footer">
       <div class="wrap">© 2026 Dominique Sanchez · <a href="../">Back to portfolio</a></div>
     </footer>
+    <script>
+      {
+        const slides = document.getElementById('slides');
+        const items = [...slides.querySelectorAll('.slide')];
+        const dots = [...document.querySelectorAll('#slide-dots button')];
+        const prev = document.getElementById('slide-prev');
+        const next = document.getElementById('slide-next');
+        const count = document.getElementById('slide-count');
+        let current = 0;
+        let target = null; // the slide a button asked for, until the scroll gets there
+        const go = (i) => {
+          i = Math.max(0, Math.min(items.length - 1, i));
+          target = i;
+          show(i);
+          slides.scrollTo({ left: i * slides.clientWidth, behavior: 'smooth' });
+        };
+        const show = (i) => {
+          current = i;
+          count.textContent = `${i + 1} of ${items.length}`;
+          prev.disabled = i === 0;
+          next.disabled = i === items.length - 1;
+          dots.forEach((d, j) => d.setAttribute('aria-current', j === i));
+        };
+        prev.addEventListener('click', () => go(current - 1));
+        next.addEventListener('click', () => go(current + 1));
+        dots.forEach((d, j) => d.addEventListener('click', () => go(j)));
+        slides.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight') { e.preventDefault(); go(current + 1); }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+        });
+        slides.addEventListener('scroll', () => {
+          const i = Math.round(slides.scrollLeft / slides.clientWidth);
+          if (target !== null && i !== target) return; // still moving to the chosen slide
+          target = null;
+          show(i);
+        }, { passive: true });
+        // If a swipe interrupts a button scroll, trust where the scroll actually stopped.
+        slides.addEventListener('scrollend', () => {
+          target = null;
+          show(Math.round(slides.scrollLeft / slides.clientWidth));
+        });
+        show(0);
+      }
+    </script>
   </body>
 </html>

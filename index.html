@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=6" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -26,19 +26,23 @@
 
     <main id="main">
       <section class="hero">
-        <div class="wrap stack">
-          <p class="eyebrow">Computer Science · Human–computer interaction</p>
-          <h1>I’m Dominique, designing with people, not just for them.</h1>
-          <p class="lead">
-            A pharmacy technician for over 10 years, now earning a second bachelor’s degree in Computer Science with a
-            concentration in human–computer interaction.
-          </p>
+        <div class="wrap hero-split">
+          <div class="stack">
+            <p class="eyebrow">Computer Science · Human–computer interaction</p>
+            <h1>I’m Dominique, designing with people, not just for them.</h1>
+            <p class="lead">
+              A pharmacy technician for over 10 years, now earning a second bachelor’s degree in Computer Science with a
+              concentration in human–computer interaction.
+            </p>
+          </div>
+          <img class="portrait" src="images/dominique.webp" width="640" height="800" alt="Dominique Sanchez" />
         </div>
       </section>
 
       <section id="projects">
         <div class="wrap">
           <h2>Projects</h2>
+          <div class="projects">
           <article class="project">
             <div class="stack">
               <p class="eyebrow">Research, design and a phone app in progress</p>
@@ -61,6 +65,21 @@
             </div>
             <img src="meddiedose/images/today.webp" width="390" height="844" alt="MeddieDose Today screen: a week of logged doses, a daily check-in, and today’s doses by time." />
           </article>
+
+          <!-- Research card: hidden until the description and image are ready. Remove "hidden" to show it. -->
+          <article class="project" hidden>
+            <div class="stack">
+              <p class="eyebrow">Undergraduate research</p>
+              <h3>Picturing the Metaphor</h3>
+              <p><span class="fill">One or two sentences in your words about the research.</span></p>
+              <ul class="tags" aria-label="Skills">
+                <li>HCI research</li>
+                <li>Generative AI</li>
+                <li>Study design</li>
+              </ul>
+            </div>
+          </article>
+          </div>
         </div>
       </section>
 
