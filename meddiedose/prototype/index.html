@@ -33,7 +33,7 @@
       /* Phone frame on larger screens, matching the slideshow on the case study.
          On a real phone the prototype stays full screen. */
       @media (min-width: 600px) and (min-height: 640px) {
-        body { display: flex; justify-content: center; align-items: flex-start; min-height: 100dvh; box-sizing: border-box; padding-top: 68px; padding-bottom: 24px; }
+        body { display: flex; justify-content: center; align-items: flex-start; min-height: 100dvh; box-sizing: border-box; padding-top: 68px; padding-bottom: 24px; align-items: flex-start; }
         #root {
           position: relative;
           height: auto;
@@ -54,12 +54,15 @@
           border-radius: 999px;
           background: #6c7bb3;
         }
-        /* Height fills the window (up to a real phone's 844px); width follows it so
-           the phone keeps real-phone proportions instead of getting short and wide. */
+        /* The app stays a real 390 x 844 phone screen; the whole phone is scaled down
+           (--phone-zoom, set by the script below) so it looks like a phone on a desk,
+           matching the screenshots in the case study, and always fits the window. */
+        #root {
+          zoom: var(--phone-zoom, 0.8);
+        }
         .screen {
-          --phone-h: min(844px, calc(100dvh - 134px));
-          height: var(--phone-h) !important;
-          width: clamp(320px, calc(var(--phone-h) / 2.05), 390px) !important;
+          height: 844px !important;
+          width: 390px !important;
           max-width: none !important;
           border-radius: 24px 24px 38px 38px;
           box-shadow: none !important;
@@ -82,6 +85,18 @@
           background-size: cover !important; background-repeat: no-repeat !important; }
         #root { box-shadow: inset 0 0 0 2px #b4c1ec, 0 2px 4px rgb(0 0 0 / 0.3), 18px 28px 44px -12px rgb(0 0 0 / 0.55) !important; } }
     </style>
+    <script>
+      {
+        // Scale the phone to about the size of the case study screenshots, smaller if the window is short.
+        const fit = () => {
+          const room = window.innerHeight - 44 - 24 - 24; // top bar and some breathing room
+          const z = Math.max(0.55, Math.min(0.8, room / (844 + 42)));
+          document.documentElement.style.setProperty('--phone-zoom', z.toFixed(3));
+        };
+        fit();
+        window.addEventListener('resize', fit);
+      }
+    </script>
   </head>
   <body>
     <nav class="portfolio-bar" aria-label="Portfolio"><a href="../">← Back to the case study</a><span>MeddieDose prototype · sample data</span></nav>
