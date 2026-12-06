@@ -17,4 +17,4 @@ Text in yellow (`<span class="fill">…</span>`) is a placeholder to replace wit
 
 ## Rebuilding the prototype
 
-The prototype is the `prototype` branch built with two changes for GitHub Pages: relative asset paths (`base: './'` in `vite.config.ts`) and hash-based links (`HashRouter` instead of `BrowserRouter` in `src/main.tsx`), so every screen works at `/meddiedose/prototype/`. Copy the build output (`dist/`) into `meddiedose/prototype/`.
+The prototype is the `prototype` branch built with two changes for GitHub Pages: relative asset paths (`base: './'` in `vite.config.ts`) and hash-based links (`HashRouter` instead of `BrowserRouter` in `src/main.tsx`), so every screen works at `/meddiedose/prototype/`. Copy the build output (`dist/`) into `meddiedose/prototype/`, then copy the portfolio banner and phone-frame `<style>` block from the old `meddiedose/prototype/index.html` into the new one (it lives in the built page, not the app).
