@@ -407,8 +407,8 @@ section + section {
 }
 @media (prefers-color-scheme: dark) {
   .theme-research {
-    --accent: #7fc4a1;
-    --accent-soft: #1d3a2e;
+    --accent: #90c1a8;
+    --accent-soft: #284336;
   }
 }
 .note {
