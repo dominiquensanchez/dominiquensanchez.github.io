@@ -397,6 +397,11 @@ section + section {
 .figure-narrow img {
   max-width: min(640px, 100%);
 }
+.note {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: -4px;
+}
 .tools {
   font-size: 15px;
   color: var(--muted);
