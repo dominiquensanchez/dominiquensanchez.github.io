@@ -35,7 +35,7 @@
         #root {
           position: relative;
           height: auto;
-          width: 408px;
+          width: auto;
           padding: 30px 9px 12px;
           border-radius: 48px;
           background: #8b9fe0;
@@ -52,12 +52,22 @@
           border-radius: 999px;
           background: #6c7bb3;
         }
+        /* Height fills the window (up to a real phone's 844px); width follows it so
+           the phone keeps real-phone proportions instead of getting short and wide. */
         .screen {
-          width: 390px !important;
+          --phone-h: min(844px, calc(100dvh - 134px));
+          height: var(--phone-h) !important;
+          width: clamp(320px, calc(var(--phone-h) / 2.05), 390px) !important;
           max-width: none !important;
-          height: min(844px, calc(100dvh - 44px - 24px - 24px - 42px)) !important;
           border-radius: 24px 24px 38px 38px;
           box-shadow: none !important;
+        }
+        /* Phones don't show scrollbars; scrolling still works with the wheel, trackpad or keys. */
+        .screen * {
+          scrollbar-width: none;
+        }
+        .screen *::-webkit-scrollbar {
+          display: none;
         }
       }
     </style>
